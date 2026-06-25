@@ -1,0 +1,1 @@
+ALTER TABLE docreader.documents ADD COLUMN IF NOT EXISTS chunk_count INTEGER DEFAULT 0;
